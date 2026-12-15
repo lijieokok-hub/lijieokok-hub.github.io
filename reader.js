@@ -37,10 +37,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const link = document.querySelector("[data-language-switch]");
   if (!link) return;
   const base = new URL(link.getAttribute("href"), location.href);
-  const shared = new Set(["#main", "#papers", "#publications", "#education", "#contact"]);
+  const shared = new Set(["#main", "#papers", "#publications", "#preprints", "#recent", "#education", "#contact"]);
   function keepSection() {
     const target = new URL(base.href);
-    if (shared.has(location.hash) || /^#year-\d{4}$/.test(location.hash)) target.hash = location.hash;
+    if (shared.has(location.hash) || /^#(?:preprint-)?year-\d{4}$/.test(location.hash)) target.hash = location.hash;
     link.href = target.href;
   }
   keepSection();

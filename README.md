@@ -22,3 +22,7 @@ whether followed from this page or elsewhere. It neither measures unique
 readers nor sees external publisher downloads. If the API is unavailable the
 count is hidden and the download link still works. Use a new asset for a new
 version, and verify that version's own count with a real download.
+
+## Preprints
+
+The preprint section links only to existing public records not yet listed in the journal bibliography. Use the date of the first public posting for chronological order. External arXiv links are not counted as downloads on this site.

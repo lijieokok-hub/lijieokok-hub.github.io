@@ -148,3 +148,8 @@ main > .wrap > .block:first-child{border-top:0}
 .pub-year .paper-related{margin-inline-start:0}
 .paper-download-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:.15rem .45rem;margin:.28rem 0 0;font-size:.84rem}
 .asset-download-count{color:var(--sub);font-size:.8em;font-variant-numeric:tabular-nums}
+
+.preprint-section{margin-top:1.3rem;position:relative;scroll-margin-top:1.5rem}
+.preprint-section .pub-heading{margin-bottom:.6rem}
+.preprint-section time{font-variant-numeric:tabular-nums}
+@media(max-width:460px){.bar .nav{flex-wrap:wrap;flex:1 1 11rem}.bar .nav>a{white-space:nowrap}}
