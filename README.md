@@ -3,3 +3,22 @@
 Public academic homepage: <https://lijieokok-hub.github.io/>.
 
 The Chinese and English pages list published work by journal issue year (online publication year for work not yet assigned to an issue). No unpublished drafts or PDF files are stored here.
+
+## Download totals
+
+The site does not log visits, author-link clicks, or publisher-link clicks.
+For a PDF that the author has expressly cleared for public redistribution, use
+a public GitHub Release asset in this repository. In both languages add the
+same direct asset link below the corresponding citation, in a
+`<div class="paper-download-links">`, with `data-download-count` on the link:
+
+```html
+<a data-download-count href="https://github.com/lijieokok-hub/lijieokok-hub.github.io/releases/download/TAG/FILE.pdf">PDF</a>
+```
+
+The UI reads only GitHub's cumulative aggregate for that exact asset. Both
+languages share the total. The total covers requests against the asset URL,
+whether followed from this page or elsewhere. It neither measures unique
+readers nor sees external publisher downloads. If the API is unavailable the
+count is hidden and the download link still works. Use a new asset for a new
+version, and verify that version's own count with a real download.

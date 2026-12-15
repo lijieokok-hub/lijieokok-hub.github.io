@@ -138,3 +138,13 @@ main > .wrap > .block:first-child{border-top:0}
 .pub-year .paper-related{display:inline-block;margin-inline-start:.55rem;font-size:.82em;white-space:normal}
 [hidden]{display:none!important}
 @media(max-width:610px){.pub-year{grid-template-columns:minmax(0,1fr);gap:.4rem}.pub-year h3{padding:0}.pub-total{margin-top:0}.pub-year .paper-related{margin-inline-start:.4rem}}
+
+/* Inline citation details, with a publisher link on the journal name. */
+.pub-year .paper-title{display:block;margin:0 0 .12em;font-size:1rem;line-height:1.4;font-weight:690;color:var(--ink);overflow-wrap:anywhere}
+.pub-year .paper-details{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem .5rem}
+.pub-year .paper-separator{color:var(--sub);opacity:.65}
+.pub-year .paper-venue{min-width:0;overflow-wrap:anywhere}
+.pub-year .venue-link{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:.06em}
+.pub-year .paper-related{margin-inline-start:0}
+.paper-download-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:.15rem .45rem;margin:.28rem 0 0;font-size:.84rem}
+.asset-download-count{color:var(--sub);font-size:.8em;font-variant-numeric:tabular-nums}

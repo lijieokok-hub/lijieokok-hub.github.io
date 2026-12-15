@@ -16,7 +16,7 @@
   for (const group of groups) for (const node of group.papers) {
     const namesHere = [...names].filter(([,enName])=>node.textContent.includes(enName)).map(([zhName])=>zhName).join(" ");
     node.dataset.search = normalize(group.year + " " + node.textContent + " " + namesHere
-      + " " + node.querySelector(".paper-title").getAttribute("href").replace("https://doi.org/",""));
+      + " " + node.querySelector(".venue-link").getAttribute("href").replace("https://doi.org/",""));
   }
   function update() {
     const terms = normalize(input.value.trim()).split(/\s+/).filter(Boolean);
