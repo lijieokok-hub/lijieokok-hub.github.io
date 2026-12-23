@@ -6,7 +6,7 @@ The Chinese and English pages list published work by journal issue year (online 
 
 ## Download totals
 
-The site does not log visits, author-link clicks, or publisher-link clicks.
+The site does not log author-link clicks or publisher-link clicks. Homepage page views are recorded separately from download totals. The Chinese and English homepages share an anonymous cumulative total from the launch of the counter. Opening or reloading either homepage counts as one view; no historical count, unique visitors, individual page paths or reader identity are inferred. The counter uses an independent aggregate at the owner's Mathematics · Understanding service, with an expiring random event ID for deduplicating retries. It sends no cookies, account identifiers, or referrer. The daily limit is 5,000 recorded views. The total does not include the Mathematics · Understanding site's views.
 For a PDF that the author has expressly cleared for public redistribution, use
 a public GitHub Release asset in this repository. In both languages add the
 same direct asset link below the corresponding citation, in a
