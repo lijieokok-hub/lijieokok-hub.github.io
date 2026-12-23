@@ -335,10 +335,11 @@ main > .wrap > .block:first-child{border-top:0}
   .pub-year-nav { gap: .45rem .85rem; }
 }
 
-/* The public aggregate count belongs with the profile, within the first screen. */
-.academic-visit{margin-top:.9rem;font-size:.9rem;color:var(--sub);font-variant-numeric:tabular-nums;line-height:1.55;max-width:100%}
+/* Prominent but restrained visitor total, at the end of the academic homepage. */
+.academic-visit{margin-inline-start:auto;font-size:.9rem;color:var(--sub);font-variant-numeric:tabular-nums;line-height:1.55;max-width:100%;scroll-margin-top:2rem}
 .academic-visit summary{cursor:pointer;color:var(--accent);width:fit-content;max-width:100%;padding:.3rem .7rem;border:1px solid var(--edge);border-radius:.25rem;background:var(--wash)}
 .academic-visit summary span{font-weight:700;color:var(--ink);padding-left:.18em}
 .academic-visit summary:hover{border-color:var(--ochre)}
 .academic-visit p{max-width:46rem;margin:.55rem 0 0;font-size:.85rem}
-@media(max-width:610px){.academic-visit{margin-top:.7rem}}
+.academic-visit[open]{flex-basis:100%;margin-inline-start:0}
+@media(max-width:610px){.academic-visit{margin-inline-start:0;flex-basis:100%;margin-top:.45rem}}
