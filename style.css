@@ -153,3 +153,184 @@ main > .wrap > .block:first-child{border-top:0}
 .preprint-section .pub-heading{margin-bottom:.6rem}
 .preprint-section time{font-variant-numeric:tabular-nums}
 @media(max-width:460px){.bar .nav{flex-wrap:wrap;flex:1 1 11rem}.bar .nav>a{white-space:nowrap}}
+
+
+/* Wide editorial layout, shared by the Chinese and English editions. */
+:root {
+  --wide: 100rem;
+  --ink: #172735;
+  --sub: #53616a;
+  --accent: #275666;
+  --edge: #dedbd3;
+  --paper: #f7f6f2;
+  --surface: #fffefa;
+  --wash: #eeeee6;
+  --line-soft: #e9e6df;
+  --focus: #8b6a3e;
+  --ochre: #9a8055;
+}
+:root[data-reader-colour="dark"] {
+  --ink: #ecf0ed;
+  --sub: #b7c4c7;
+  --accent: #a7d2d5;
+  --edge: #3d484c;
+  --paper: #151e23;
+  --surface: #1d2a30;
+  --wash: #2a393e;
+  --line-soft: #344247;
+  --focus: #d8b985;
+  --ochre: #bd9b67;
+}
+.wrap {
+  width: min(90%, var(--wide));
+}
+.sitebar {
+  border-top: 3px solid var(--ochre);
+}
+.bar {
+  padding-block: .85rem;
+  gap: .65rem 1rem;
+}
+.mark {
+  font-size: .96rem;
+  font-weight: 660;
+  letter-spacing: .01em;
+}
+.nav {
+  font-size: .86rem;
+  gap: .45rem 1.3rem;
+}
+.nav > a {
+  color: var(--accent);
+}
+.language-switch, .reader-settings summary {
+  border-radius: .28rem;
+}
+.hero {
+  border-bottom: 1px solid var(--edge);
+}
+.hero-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(9rem, 23%);
+  gap: clamp(1rem, 4vw, 3.25rem);
+  padding-block: clamp(2.1rem, 4.2vw, 3.6rem) clamp(1.7rem, 3.1vw, 2.8rem);
+}
+.hero h1 {
+  font-size: clamp(2.55rem, 4.5vw, 3.8rem);
+  font-weight: 600;
+  letter-spacing: -.035em;
+  margin-bottom: .4rem;
+}
+.role {
+  margin: .45rem 0 .65rem;
+  font-size: 1.02rem;
+  font-weight: 650;
+}
+.intro {
+  max-width: 55rem;
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+.plot {
+  max-width: 20rem;
+  opacity: .91;
+}
+.block {
+  padding-block: 1.9rem 2rem;
+}
+.block h2 {
+  font: 600 clamp(1.35rem, 2.3vw, 1.65rem)/1.25 var(--serif);
+  letter-spacing: -.015em;
+}
+.pub-heading {
+  margin-bottom: 1.05rem;
+  align-items: center;
+}
+.pub-note {
+  font-size: .86rem;
+  line-height: 1.55;
+}
+.pub-total {
+  color: var(--accent);
+  border-radius: .25rem;
+  font-size: .8rem;
+  font-weight: 620;
+  letter-spacing: .025em;
+  background: var(--surface);
+}
+.pub-search {
+  margin-bottom: 1rem;
+  max-width: 68rem;
+}
+.pub-search label {
+  font-size: .79rem;
+  font-weight: 650;
+  letter-spacing: .018em;
+}
+.pub-search-row input, .pub-search-row button {
+  background: var(--surface);
+  border-radius: .26rem;
+}
+.pub-search-row input {
+  padding: .49em .72em;
+  font-size: .94rem;
+}
+.pub-year-nav {
+  gap: .45rem 1.15rem;
+  padding-block: .3rem .35rem;
+  margin-bottom: .55rem;
+}
+.pub-year-nav a {
+  color: var(--accent);
+  font-size: .85rem;
+  font-weight: 650;
+}
+.pub-year {
+  grid-template-columns: minmax(4.25rem, 8%) minmax(0, 1fr);
+  gap: 1.65rem;
+  padding: 1.15rem 0 .95rem;
+}
+.pub-year h3 {
+  color: var(--ochre);
+  font: 600 1.05rem/1.4 var(--serif);
+  letter-spacing: .02em;
+}
+.pub-year .paper-title {
+  color: var(--ink);
+  font: 600 1.12rem/1.4 var(--serif);
+  margin: 0 0 .22em;
+}
+.pub-year .pubs li {
+  padding-block: .75rem .8rem;
+}
+.pub-year .meta {
+  font-size: .86rem;
+  line-height: 1.55;
+}
+.pub-year .venue-link {
+  text-decoration-color: color-mix(in srgb, var(--accent) 48%, transparent);
+}
+.pub-year .venue-link:hover {
+  text-decoration-color: var(--accent);
+}
+.footer {
+  padding-block: 1.1rem 1.75rem;
+}
+@media (max-width: 850px) {
+  .wrap { width: 92%; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(7.25rem, 21%); gap: 1.25rem; }
+  .pub-year { grid-template-columns: minmax(4rem, 11%) minmax(0, 1fr); gap: .8rem; }
+}
+@media (max-width: 610px) {
+  .wrap { width: calc(100% - 1.5rem); }
+  .bar { gap: .5rem .7rem; padding-block: .7rem; }
+  .bar .nav { margin-inline-start: 0; gap: .3rem .85rem; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: .6rem; padding-block: 1.5rem 1.35rem; }
+  .hero h1 { font-size: clamp(2.05rem, 8vw, 2.8rem); }
+  .role { font-size: .95rem; }
+  .intro { font-size: .95rem; }
+  .plot { width: min(100%, 8rem); justify-self: start; }
+  .block { padding-block: 1.35rem 1.5rem; }
+  .pub-year { grid-template-columns: minmax(0, 1fr); gap: .35rem; padding-block: .9rem; }
+  .pub-year .paper-title { font-size: 1.02rem; }
+  .pub-year-nav { gap: .45rem .85rem; }
+}
